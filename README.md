@@ -18,4 +18,4 @@ I'm a highly versatile Full Stack Developer—a true Swiss Army knife of technol
 **🌐 Connect with me:**
 * **Current Project:** [mockbite.com](https://www.mockbite.com/pt)
 * **LinkedIn:** [limalcs](https://www.linkedin.com/in/limalcs/?locale=en-US)
-* **Email:** [llucaslimaleite@gmail.com](mailto:llucaslimaleite@gmail.com) *(Setting up my professional domain email, but this works perfectly for now!)*
+* **Email:** [lucas@lucaslimaleite.com](mailto:lucas@lucaslimaleite.com)
